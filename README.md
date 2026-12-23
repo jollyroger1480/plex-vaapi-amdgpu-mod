@@ -85,6 +85,8 @@ docker push <registry>/plex-vaapi-amdgpu-mod
 
 The engine tracks `alpine:edge`, so a plain rebuild whenever Mesa releases picks up the new driver.
 
+What changed in this fork, by date: [CHANGELOG.md](CHANGELOG.md).
+
 ## Alternative: bake the engine into your Plex image (no mod at all)
 
 If you'd rather not use the `DOCKER_MODS` mechanism at all (one fewer moving part at container start — the mod download can't fail), build your own Plex image with the Mesa stack inside it. This is how this fork's author runs it in production, verified the same day as the mod path.
